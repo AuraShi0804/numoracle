@@ -1,0 +1,31 @@
+library,op,dtype,shape,seed,kind,verdict,source
+unsloth,rms_layernorm,bf16,"[4, 17]",42,correct,pass,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,rms_layernorm,bf16,"[4, 17]",42,injected_fault,fail,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,rms_layernorm,fp16,"[4, 17]",42,correct,pass,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,rms_layernorm,fp16,"[4, 17]",42,injected_fault,fail,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,rms_layernorm,fp32,"[4, 17]",42,correct,pass,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,rms_layernorm,fp32,"[4, 17]",42,injected_fault,fail,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,rope,bf16,"[1, 4, 2, 1, 8]",42,correct,pass,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,rope,bf16,"[1, 4, 2, 1, 8]",42,injected_fault,fail,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,rope,fp16,"[1, 4, 2, 1, 8]",42,correct,pass,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,rope,fp16,"[1, 4, 2, 1, 8]",42,injected_fault,fail,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,rope,fp32,"[1, 4, 2, 1, 8]",42,correct,pass,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,rope,fp32,"[1, 4, 2, 1, 8]",42,injected_fault,fail,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,swiglu,bf16,"[4, 17]",42,correct,pass,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,swiglu,bf16,"[4, 17]",42,injected_fault,fail,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,swiglu,fp16,"[4, 17]",42,correct,pass,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,swiglu,fp16,"[4, 17]",42,injected_fault,fail,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,swiglu,fp32,"[4, 17]",42,correct,pass,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,swiglu,fp32,"[4, 17]",42,injected_fault,fail,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,geglu,bf16,"[4, 17]",42,correct,pass,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,geglu,bf16,"[4, 17]",42,injected_fault,fail,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,geglu,fp16,"[4, 17]",42,correct,pass,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,geglu,fp16,"[4, 17]",42,injected_fault,fail,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,geglu,fp32,"[4, 17]",42,correct,pass,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,geglu,fp32,"[4, 17]",42,injected_fault,fail,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,cross_entropy,bf16,"[4, 17]",42,correct,pass,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,cross_entropy,bf16,"[4, 17]",42,injected_fault,fail,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,cross_entropy,fp16,"[4, 17]",42,correct,pass,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,cross_entropy,fp16,"[4, 17]",42,injected_fault,fail,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,cross_entropy,fp32,"[4, 17]",42,correct,pass,52e744ea026f027ca390e0f0efcf885ded8b3cad
+unsloth,cross_entropy,fp32,"[4, 17]",42,injected_fault,fail,52e744ea026f027ca390e0f0efcf885ded8b3cad
