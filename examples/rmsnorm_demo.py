@@ -4,7 +4,12 @@ For comparison, torch.testing.assert_close with its default bf16 tolerances acce
 
 Run from the repository root:  python examples/rmsnorm_demo.py
 """
+import pathlib
+import sys
+
 import torch
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))  # run from a checkout without installing
 
 import numoracle.shadow as no
 from numoracle import check_kernel, refs

@@ -1,0 +1,6 @@
+# CPU test suite
+-r requirements.txt
+numpy
+pytest
+mpmath
+triton  # some tests run Triton kernels in its CPU interpreter (Linux)

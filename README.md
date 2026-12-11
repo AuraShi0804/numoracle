@@ -72,14 +72,15 @@ NVFP4), RMSNorm, LayerNorm, fused RMSNorm + FP8 quantization, softmax, attention
 ## Running the tests and experiments
 
 ```bash
-pip install pytest mpmath
+pip install -r requirements-dev.txt
 python -m pytest -q -m "not slow"
 ```
 
-The tests run on CPU. The GPU campaigns need an NVIDIA GPU with PyTorch 2.11 and Triton 3.6
-(we used an RTX PRO 6000 Blackwell and an A100), for example:
+The tests run on CPU (about 11 minutes on two cores). The GPU campaigns need an NVIDIA GPU with
+the versions in `requirements-gpu.txt` (we used an RTX PRO 6000 Blackwell and an A100), for example:
 
 ```bash
+pip install -r requirements-gpu.txt
 python -m experiments.step0                                   # per-GPU calibration (< 1 min)
 python -m experiments.mutation --subjects liger,unsloth,vllm_ssd --out results/
 python -m experiments.historical.cli --out results/historical
